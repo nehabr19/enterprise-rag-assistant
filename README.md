@@ -69,6 +69,13 @@ A Python-based application for searching and retrieving information from PDF doc
    streamlit run frontend/app.py
    ```
 
+   <img width="1907" height="1072" alt="image" src="https://github.com/user-attachments/assets/84993042-a91a-488a-8fcb-db10a181daa5" />
+
+
+   <img width="1901" height="1062" alt="image" src="https://github.com/user-attachments/assets/4cfcf727-bf52-45c2-8b5a-ea4f3983de7d" />
+
+
+
 ## Note
 
 This project was developed as a hands-on implementation of document processing, information retrieval, and API-based application development.
