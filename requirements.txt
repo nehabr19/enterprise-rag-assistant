@@ -1,0 +1,11 @@
+
+google-genai
+python-dotenv
+pymupdf
+chromadb
+rank-bm25
+sentence-transformers
+fastapi
+uvicorn
+streamlit
+requests
